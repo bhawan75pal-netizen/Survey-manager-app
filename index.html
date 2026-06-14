@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SurveyPro - Home</title>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#f7f9fb"/>
+<link rel="apple-touch-icon" href="icons/icon-192.png"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<meta name="apple-mobile-web-app-title" content="SurveyPro"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2d3133",
+                    "tertiary-fixed": "#d8e3fa",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "tertiary-fixed-dim": "#bcc7dd",
+                    "on-secondary-fixed": "#370e00",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e0e3e5",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#d0e9d4",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "primary": "#061b0e",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "error": "#ba1a1a",
+                    "on-surface": "#191c1e",
+                    "on-tertiary-fixed": "#111c2c",
+                    "inverse-primary": "#b4cdb8",
+                    "background": "#f7f9fb",
+                    "tertiary-container": "#212c3d",
+                    "outline-variant": "#c3c8c1",
+                    "surface-container-low": "#f2f4f6",
+                    "secondary-fixed": "#ffdbce",
+                    "secondary-fixed-dim": "#ffb599",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "error": "#ba1a1a",
+                    "on-surface": "#191c1e",
+                    "on-tertiary-fixed": "#111c2c",
+                    "inverse-primary": "#b4cdb8",
+                    "background": "#f7f9fb",
+                    "tertiary-container": "#212c3d",
+                    "outline-variant": "#c3c8c1",
+                    "surface-container-low": "#f2f4f6",
+                    "secondary-fixed": "#ffdbce",
+                    "secondary-fixed-dim": "#ffb599",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e6e8ea",
+                    "tertiary": "#0c1728",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-primary-container": "#819986",
+                    "surface-container": "#eceef0",
+                    "secondary-container": "#fe5f00",
+                    "surface-bright": "#f7f9fb",
+                    "primary-fixed-dim": "#b4cdb8",
+                    "surface-tint": "#4d6453",
+                    "outline": "#737973",
+                    "surface": "#f7f9fb",
+                    "on-primary-fixed": "#0b2013",
+                    "on-primary-fixed-variant": "#364c3c",
+                    "secondary": "#a63b00",
+                    "on-tertiary-container": "#8893a8",
+                    "on-surface-variant": "#434843",
+                    "on-background": "#191c1e",
+                    "on-secondary-fixed-variant": "#7f2b00",
+                    "on-secondary-container": "#521900",
+                    "primary-container": "#1b3022"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "container-max": "1200px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "32px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "data-mono": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "data-mono": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .chart-container {
+            position: relative;
+            height: 200px;
+            width: 100%;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #061b0e;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim w-full top-0 sticky z-40 border-b border-outline-variant dark:border-outline flex items-center justify-between px-margin-mobile h-14">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed">map</span>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">SurveyPro</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-high transition-colors p-2 rounded-full">search</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-high transition-colors p-2 rounded-full">notifications</button>
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-bold text-xs">JD</div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-6 mb-20">
+<!-- Header Section -->
+<section class="mb-8">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">Field Operations Overview</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Real-time status of land survey projects and financial health.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Business Overview Card (Profit/Loss Chart) -->
+<div class="md:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col h-full">
+<div class="flex items-center justify-between mb-6">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Business Overview</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Monthly net performance indicator</p>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md text-secondary">+$14,250.00</span>
+<p class="font-label-caps text-label-caps text-on-primary-container bg-primary-fixed px-2 py-0.5 rounded inline-block mt-1">UP 12%</p>
+</div>
+</div>
+<div class="chart-container mt-auto">
+<!-- Simple SVG Line Chart Representation -->
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 800 200">
+<defs>
+<lineargradient id="chartGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#a63b00;stop-opacity:0.2"></stop>
+<stop offset="100%" style="stop-color:#a63b00;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+<path d="M0,150 Q100,120 200,140 T400,80 T600,100 T800,40 L800,200 L0,200 Z" fill="url(#chartGradient)"></path>
+<path d="M0,150 Q100,120 200,140 T400,80 T600,100 T800,40" fill="none" stroke="#a63b00" stroke-width="3"></path>
+<circle cx="800" cy="40" fill="#a63b00" r="4"></circle>
+</svg>
+<div class="flex justify-between mt-4 border-t border-outline-variant pt-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">JAN</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">FEB</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">MAR</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">APR</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">MAY</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">JUN</span>
+</div>
+</div>
+</div>
+<!-- Today's Attendance Widget -->
+<div class="md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline-md text-headline-md text-on-surface">Attendance</h3>
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">TODAY</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 bg-surface-container-low rounded-lg border border-outline-variant">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-variant">
+<img alt="Employee" class="w-full h-full object-cover" data-alt="A professional headshot of a male land surveyor wearing a high-visibility safety vest, set against a blurred outdoor background of a construction site with professional lighting. The image style is clean, modern, and trustworthy, with natural colors and a high-resolution professional photography look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6zH-rd2Vy5r28Q06827khLK1oUGcK4RZwxZ0S7wrYQliTvyGRT2lpLXev3BHWhpViG__1xsMoDpLPd49iGb818DDAoWVT_BehGik3wf-B3_meqWOSD-Ank58PGU82UY03eDasUvUmkSx88-w6bKeyDrIEdKnMNws9PkL9E0SdVnGtOYhhY4mN4oC7IaJpLDiedtu2tVgKECQx6zR5MZQkQqLWH3mzOG1yvY9wVL9sv1mAG7cGvMYLfO6K3arlFp_iXMXJ-Ujw3rtH"/>
+</div>
+<div>
+<p class="font-body-lg text-body-lg font-semibold text-on-surface">Marcus Chen</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Field Lead</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-[#4caf50]">ON-SITE</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant">08:00 AM</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 bg-surface-container-low rounded-lg border border-outline-variant">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-variant">
+<img alt="Employee" class="w-full h-full object-cover" data-alt="A professional headshot of a female civil engineer in a professional office setting, wearing a clean white shirt. The background is a soft-focus architectural office with drafting tables and blueprints. The lighting is soft and flattering, emphasizing a modern professional and reliable atmosphere with a minimalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC17M8PiVqK9T_SO9hml8BKM2HXtHBv_HMxTikoK-H50v50outfKaI2_4LV9oZEf5QhcYQ9wbgekAPCWo0Mv7lXpk8rWCOa3TdDiMG331Wy9YwCvBIwJ8Mo1J6h8EOhl6WaSnfkuJZKLllvqFrF8zzJDpnuYfy6xJwtE5bQlxBpytJfv9KMI0IcLOPzg9-KDX8ZWsTNWgMuzudsg8QbNNHgybhIyAM4kSkbTizUPfumethVMxG21ZTwlmKmpF0d29Bmh4184B7K1FMN"/>
+</div>
+<div>
+<p class="font-body-lg text-body-lg font-semibold text-on-surface">Sarah Miller</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">GIS Analyst</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-primary">OFFICE</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant">08:45 AM</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 bg-surface-container-low rounded-lg border border-outline-variant">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-variant">
+<img alt="Employee" class="w-full h-full object-cover" data-alt="A portrait of a male land surveyor professional in a technical environment, wearing a safety helmet and glasses. The setting is an engineering workspace with high-tech surveying equipment in the background. The lighting is crisp and detailed, capturing a sense of professional reliability and precision in a modern technical field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxFf-P-7oIWUPkk1xV8DAMccbOo4hLBjgxsLoMixLioqpkT9UcKviQX-m_2flN3eaHNKW89eTnrG6LB-krKPckEBtk-0UfRyzMaHYKe8zDov6ulbHkPsxWoEuhBaw_mSYYYH3w7ttxKHDH_qdOjj_vJbrifksHSeqbFfhdVThQb4Qa0m8QqjkW-EchDk4Dl692OMZbZsKqxzfsH9lirDAzngrGgZ4erkr0H6UpJQfYXKdQvijjlwcdQXnkICxJ-L57FbQlBL5cLzHf"/>
+</div>
+<div>
+<p class="font-body-lg text-body-lg font-semibold text-on-surface">David Park</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Technician</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-secondary">TRANSIT</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant">N/A</span>
+</div>
+</div>
+</div>
+<button class="mt-6 w-full py-2 border border-outline-variant font-label-caps text-label-caps text-on-surface-variant rounded hover:bg-surface-container transition-colors">VIEW ALL ROSTER</button>
+</div>
+<!-- Project Summary Card -->
+<div class="md:col-span-12 bg-surface-container-lowest border border-outline-variant rounded-lg p-6">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Project Summary</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Active project distribution</p>
+</div>
+<button class="flex items-center gap-2 text-primary font-label-caps text-label-caps hover:underline">
+                        FULL REPORT <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-4 border border-outline-variant rounded flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-secondary mb-2" style="font-size: 32px;">pending_actions</span>
+<p class="font-headline-lg text-headline-lg text-on-surface">12</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">ONGOING</p>
+<div class="w-full h-1 bg-surface-container-high mt-4 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 65%;"></div>
+</div>
+</div>
+<div class="p-4 border border-outline-variant rounded flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary-container mb-2" style="font-size: 32px;">event_upcoming</span>
+<p class="font-headline-lg text-headline-lg text-on-surface">08</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">UPCOMING</p>
+<div class="w-full h-1 bg-surface-container-high mt-4 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full" style="width: 40%;"></div>
+</div>
+</div>
+<div class="p-4 border border-outline-variant rounded flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-on-primary-container mb-2" style="font-size: 32px;">task_alt</span>
+<p class="font-headline-lg text-headline-lg text-on-surface">45</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">COMPLETED</p>
+<div class="w-full h-1 bg-surface-container-high mt-4 rounded-full overflow-hidden">
+<div class="bg-on-primary-container h-full" style="width: 100%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Activity / Map Placeholder -->
+<div class="md:col-span-12 h-64 rounded-lg border border-outline-variant relative overflow-hidden bg-surface-container-high">
+<img alt="Map View" class="w-full h-full object-cover grayscale opacity-50" data-location="Chicago" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvjOCOYpx4CfR9XQQxMErBwtU_aGaSUVkS-qVUtu3Sdc6TcpyW0UangbzCvoZFchyxqhCqErXQWf_sruf46XopPBTc98upSQv4IzQOiKmTSjLx9LNBmVT5Ynjew8lWjmTp5KGoMK_8STaScDGSZKGEBH_IBDOxAlLSUMLTwGqHyPh-xlQcKs5eG08X26tNq5dsaSuG8PdQXpfdE1FAoI4_GcfGLTCRsIOXIO0kQhPfb4w4zflO-XFBGQ3Sm710VfWSqE7XxSoYT7EC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent flex items-end p-6">
+<div class="flex items-center gap-4">
+<div class="p-3 bg-secondary rounded shadow-lg text-white">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md text-on-surface">Current Field Sites</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">3 active teams in the downtown metropolitan area</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Quick Action FAB -->
+<div class="fixed bottom-24 right-margin-mobile md:right-margin-desktop z-50">
+<button class="w-14 h-14 bg-secondary text-white rounded-full flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-all" id="fab-button">
+<span class="material-symbols-outlined" style="font-size: 32px;">add</span>
+</button>
+<!-- Mini Menu (Hidden by default) -->
+<div class="absolute bottom-16 right-0 flex flex-col gap-3 opacity-0 pointer-events-none transition-all duration-300 translate-y-4" id="fab-menu">
+<button class="flex items-center gap-3 bg-surface-container-lowest border border-outline-variant px-4 py-2 rounded-lg shadow hover:bg-surface-container transition-colors">
+<span class="font-label-caps text-label-caps text-on-surface">NEW PROJECT</span>
+<span class="material-symbols-outlined text-secondary">architecture</span>
+</button>
+<button class="flex items-center gap-3 bg-surface-container-lowest border border-outline-variant px-4 py-2 rounded-lg shadow hover:bg-surface-container transition-colors">
+<span class="font-label-caps text-label-caps text-on-surface">LOG EXPENSE</span>
+<span class="material-symbols-outlined text-secondary">payments</span>
+</button>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 h-16 bg-surface-container-lowest dark:bg-surface-container-high border-t border-outline-variant dark:border-outline flex justify-around items-center px-4">
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed font-bold hover:bg-surface-container dark:hover:bg-surface-variant transition-colors rounded-lg px-4 py-1" href="index.html">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-caps text-label-caps">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container dark:hover:bg-surface-variant transition-colors rounded-lg px-4 py-1" href="projects.html">
+<span class="material-symbols-outlined">architecture</span>
+<span class="font-label-caps text-label-caps">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container dark:hover:bg-surface-variant transition-colors rounded-lg px-4 py-1" href="finance.html">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label-caps text-label-caps">Finance</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container dark:hover:bg-surface-variant transition-colors rounded-lg px-4 py-1" href="team.html">
+<span class="material-symbols-outlined">group</span>
+<span class="font-label-caps text-label-caps">Team</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction for FAB menu
+        const fabButton = document.getElementById('fab-button');
+        const fabMenu = document.getElementById('fab-menu');
+        let isOpen = false;
+
+        fabButton.addEventListener('click', () => {
+            isOpen = !isOpen;
+            if (isOpen) {
+                fabMenu.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                fabMenu.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                fabButton.style.transform = 'rotate(45deg)';
+            } else {
+                fabMenu.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                fabMenu.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                fabButton.style.transform = 'rotate(0deg)';
+            }
+        });
+
+        // Close menu on outside click
+        document.addEventListener('click', (e) => {
+            if (!fabButton.contains(e.target) && !fabMenu.contains(e.target) && isOpen) {
+                isOpen = false;
+                fabMenu.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                fabMenu.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                fabButton.style.transform = 'rotate(0deg)';
+            }
+        });
+    </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('service-worker.js').catch(() => {});
+  });
+}
+</script>
+</body></html>

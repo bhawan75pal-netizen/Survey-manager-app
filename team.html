@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SurveyPro - Team</title>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#f7f9fb"/>
+<link rel="apple-touch-icon" href="icons/icon-192.png"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<meta name="apple-mobile-web-app-title" content="SurveyPro"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2d3133",
+                    "tertiary-fixed": "#d8e3fa",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "tertiary-fixed-dim": "#bcc7dd",
+                    "on-secondary-fixed": "#370e00",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e0e3e5",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#d0e9d4",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "primary": "#061b0e",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "error": "#ba1a1a",
+                    "on-surface": "#191c1e",
+                    "on-tertiary-fixed": "#111c2c",
+                    "inverse-primary": "#b4cdb8",
+                    "background": "#f7f9fb",
+                    "tertiary-container": "#212c3d",
+                    "outline-variant": "#c3c8c1",
+                    "surface-container-low": "#f2f4f6",
+                    "secondary-fixed": "#ffdbce",
+                    "secondary-fixed-dim": "#ffb599",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#eceef0",
+                    "secondary-container": "#fe5f00",
+                    "surface-bright": "#f7f9fb",
+                    "primary-fixed-dim": "#b4cdb8",
+                    "surface-tint": "#4d6453",
+                    "outline": "#737973",
+                    "surface": "#f7f9fb",
+                    "on-primary-fixed": "#0b2013",
+                    "on-primary-fixed-variant": "#364c3c",
+                    "secondary": "#a63b00",
+                    "on-tertiary-container": "#8893a8",
+                    "on-surface-variant": "#434843",
+                    "on-background": "#191c1e",
+                    "on-secondary-fixed-variant": "#7f2b00",
+                    "on-secondary-container": "#521900",
+                    "primary-container": "#1b3022"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "container-max": "1200px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "32px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "data-mono": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "data-mono": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .attendance-track {
+            display: grid;
+            grid-template-columns: repeat(31, 1fr);
+            gap: 2px;
+        }
+        .attendance-day {
+            height: 12px;
+            border-radius: 1px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-20">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim text-primary dark:text-primary-fixed w-full top-0 sticky z-50 border-b border-outline-variant dark:border-outline flex items-center justify-between px-margin-mobile h-14">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">map</span>
+<h1 class="font-headline-md text-headline-md font-bold">Team Management</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:bg-surface-container-high transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="hover:bg-surface-container-high transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-6">
+<!-- Dashboard Header Section -->
+<div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Attendance Tracker</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1">Daily precision logs for field surveying teams.</p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant p-4 rounded-lg flex items-center gap-4">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant">CURRENT DATE</span>
+<span class="font-data-mono text-data-mono text-primary uppercase">Oct 24, 2023</span>
+</div>
+<div class="h-8 w-[1px] bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant">TEAM SIZE</span>
+<span class="font-data-mono text-data-mono text-primary">03 Members</span>
+</div>
+</div>
+</div>
+<!-- Employee List -->
+<div class="space-y-4">
+<!-- Employee 1: Daily Wage -->
+<div class="bg-surface-container-lowest border border-outline-variant p-5 hover:border-primary-container transition-all">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 rounded-full bg-surface-container overflow-hidden border border-outline-variant shrink-0">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a middle-aged male land surveyor in high-visibility gear, set against a clean white architectural background. The image is brightly lit with a soft-key professional studio setup, emphasizing a technical and reliable persona. The overall style is modern and minimalist, aligning with high-contrast professional survey software aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHkV6X--pgOO3kqLvJzHCVQo_Yw4G9UqmUcQpHDlX0AaG3cWGC26lsIC8DDStwAAY4nHyDGroqjU2OI_67zEw1oA0UVLiuKSsXW5Nech6cAculIZ0CLzXnVcX96oj5kCt10V3Zff-lmq2mTQ5X_OXUQTMcJQ3VsGLsCl6A6trbJ2RPUcTqbG5dgfPm5taHpAGMxhuT1i9Bzxwcgrs58T1hjxh3G1n_epgxFMhWL32L4SxykLhh9JVwKjOOFBBHlbp27YF_ed43HYyN"/>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-headline-md text-primary">Marcus Thorne</h3>
+<span class="bg-secondary/10 text-secondary px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider border border-secondary/20">Daily Wage</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Senior Field Technician</p>
+<div class="mt-2 flex items-center gap-3">
+<span class="font-data-mono text-data-mono text-secondary-container font-bold">$180.00 / Day</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<div class="w-full sm:w-auto flex flex-col items-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">TODAY'S STATUS</span>
+<div class="flex items-center bg-surface-container p-1 rounded-lg border border-outline-variant w-full justify-between">
+<button class="px-4 py-1.5 rounded text-sm font-bold transition-all bg-primary text-white" onclick="toggleAttendance(this)">Present</button>
+<button class="px-4 py-1.5 rounded text-sm font-bold transition-all text-on-surface-variant hover:bg-surface-variant" onclick="toggleAttendance(this)">Absent</button>
+</div>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant hidden sm:block mx-2"></div>
+<button class="w-full sm:w-auto bg-primary text-on-primary px-6 py-3 font-label-caps text-label-caps uppercase tracking-widest hover:opacity-90 active:scale-95 transition-all" onclick="logPayment('Marcus Thorne')">Pay Salary</button>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant">
+<div class="flex justify-between items-center mb-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant">OCTOBER ATTENDANCE SUMMARY (92%)</span>
+<div class="flex gap-2 text-[10px] font-bold uppercase text-on-surface-variant">
+<span class="flex items-center gap-1"><i class="w-2 h-2 bg-primary-container rounded-full"></i> Present</span>
+<span class="flex items-center gap-1"><i class="w-2 h-2 bg-error rounded-full"></i> Absent</span>
+</div>
+</div>
+<div class="attendance-track">
+<!-- Simulated Attendance -->
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-error"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-error"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div>
+<div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div>
+</div>
+</div>
+</div>
+<!-- Employee 2: Fixed Salary -->
+<div class="bg-surface-container-lowest border border-outline-variant p-5 hover:border-primary-container transition-all">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 rounded-full bg-surface-container overflow-hidden border border-outline-variant shrink-0">
+<img class="w-full h-full object-cover" data-alt="A focused female civil engineer in a professional outdoor setting, wearing a high-visibility vest and looking confidently towards the viewer. The background features a blurred technical construction or survey site in soft daylight. The image utilizes a clean, modern aesthetic with sharp focus and a high-contrast palette of natural greens and professional slates, aligning with engineering software design language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn4hAg2ELgNroP8CYimGRDUTRNE8Th6MXaJIYMpeiUM4dMMT3sohn3dZwLfQ8xLPnUI_3bnySu-vCA9Yy4x9JKDWPXU5AyngHe7gaXq5qcu-sDoZHyB8qpcjnWVhgJhnZrbVUPGb6H7oXYr5D9jhBG5fI-nGslr41_0p5Vrb7RA4d7TRnRAg3bJkECyHJenBmo5yzkpQd2oV0GSSmWVelPys-q_tZ5qiD3GT4cQ2xdtT68Uah8h7xHVs5sDXyc1mKcbMtXwdGFC2gU"/>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-headline-md text-primary">Sarah Jenkins</h3>
+<span class="bg-primary-container/10 text-primary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider border border-primary-container/20">Fixed Salary</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">CAD Drafter & GIS Analyst</p>
+<div class="mt-2 flex items-center gap-3">
+<span class="font-data-mono text-data-mono text-secondary-container font-bold">$4,200.00 / Mo</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<div class="w-full sm:w-auto flex flex-col items-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">TODAY'S STATUS</span>
+<div class="flex items-center bg-surface-container p-1 rounded-lg border border-outline-variant w-full justify-between">
+<button class="px-4 py-1.5 rounded text-sm font-bold transition-all bg-primary text-white" onclick="toggleAttendance(this)">Present</button>
+<button class="px-4 py-1.5 rounded text-sm font-bold transition-all text-on-surface-variant hover:bg-surface-variant" onclick="toggleAttendance(this)">Absent</button>
+</div>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant hidden sm:block mx-2"></div>
+<button class="w-full sm:w-auto bg-primary text-on-primary px-6 py-3 font-label-caps text-label-caps uppercase tracking-widest hover:opacity-90 active:scale-95 transition-all" onclick="logPayment('Sarah Jenkins')">Pay Salary</button>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant">
+<div class="flex justify-between items-center mb-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant">OCTOBER ATTENDANCE SUMMARY (100%)</span>
+</div>
+<div class="attendance-track">
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div>
+<div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div>
+</div>
+</div>
+</div>
+<!-- Employee 3: Fixed Salary -->
+<div class="bg-surface-container-lowest border border-outline-variant p-5 hover:border-primary-container transition-all">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 rounded-full bg-surface-container overflow-hidden border border-outline-variant shrink-0">
+<img class="w-full h-full object-cover" data-alt="A male surveyor technician in his late 20s wearing professional high-viz safety gear and holding a digital surveying tablet. The setting is an outdoor landscape with clear blue skies and sharp, bright daylight illumination. The photographic style is crisp and professional, using a technical engineering aesthetic with high contrast and minimalist composition to represent precision and reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuTgjpBrUuJbzGOE4VlVsy9taIDxk_tTC5Ry1CImMDysT8PC5Lfdly_iGbLIc0Cix3qzw1PwNDAcQmOj9wTv5sZLlqTesSA5w5-e9XSjwnO4_deYFctCWTYp9a_YsxR6dJHMbvjX58yjhNlr2ml5mBbNOsy2dG2WblRBorDHPyGHY8NicB0ECZ6LYAy-3woTPlHvGwjSOQUO4229qBMM_1ZhE18Vn7jfiaIPYr_CyQlP-vzJ7RDejn2xAJp7JZQWzDlTcJzSMuDofZ"/>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-headline-md text-primary">Julian Vane</h3>
+<span class="bg-primary-container/10 text-primary-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider border border-primary-container/20">Fixed Salary</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Boundary Specialist</p>
+<div class="mt-2 flex items-center gap-3">
+<span class="font-data-mono text-data-mono text-secondary-container font-bold">$3,850.00 / Mo</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<div class="w-full sm:w-auto flex flex-col items-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">TODAY'S STATUS</span>
+<div class="flex items-center bg-surface-container p-1 rounded-lg border border-outline-variant w-full justify-between">
+<button class="px-4 py-1.5 rounded text-sm font-bold transition-all text-on-surface-variant hover:bg-surface-variant" onclick="toggleAttendance(this)">Present</button>
+<button class="px-4 py-1.5 rounded text-sm font-bold transition-all bg-error text-white" onclick="toggleAttendance(this)">Absent</button>
+</div>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant hidden sm:block mx-2"></div>
+<button class="w-full sm:w-auto bg-primary text-on-primary px-6 py-3 font-label-caps text-label-caps uppercase tracking-widest hover:opacity-90 active:scale-95 transition-all" onclick="logPayment('Julian Vane')">Pay Salary</button>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant">
+<div class="flex justify-between items-center mb-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant">OCTOBER ATTENDANCE SUMMARY (84%)</span>
+</div>
+<div class="attendance-track">
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-error"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-error"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-error"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-error"></div>
+<div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div><div class="attendance-day bg-primary-container"></div>
+<div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div>
+<div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div><div class="attendance-day bg-surface-variant"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Transaction Notification Overlay -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-6 py-4 rounded-lg shadow-2xl z-[100] transform translate-y-20 opacity-0 transition-all duration-300 flex items-center gap-3" id="paymentToast">
+<span class="material-symbols-outlined text-green-400">check_circle</span>
+<span class="font-body-sm text-body-sm" id="toastMessage">Transaction logged successfully</span>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 h-16 bg-surface-container-lowest dark:bg-surface-container-high border-t border-outline-variant dark:border-outline flex justify-around items-center px-4">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container dark:hover:bg-surface-variant transition-colors w-full h-full" href="index.html">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-caps text-label-caps">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container dark:hover:bg-surface-variant transition-colors w-full h-full" href="projects.html">
+<span class="material-symbols-outlined">architecture</span>
+<span class="font-label-caps text-label-caps">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container dark:hover:bg-surface-variant transition-colors w-full h-full" href="finance.html">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label-caps text-label-caps">Finance</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed font-bold hover:bg-surface-container dark:hover:bg-surface-variant transition-colors w-full h-full active:scale-95 transition-transform duration-100" href="team.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-label-caps text-label-caps">Team</span>
+</a>
+</nav>
+<script>
+        function toggleAttendance(btn) {
+            const container = btn.parentElement;
+            const buttons = container.querySelectorAll('button');
+            
+            buttons.forEach(b => {
+                b.classList.remove('bg-primary', 'bg-error', 'text-white');
+                b.classList.add('text-on-surface-variant', 'hover:bg-surface-variant');
+            });
+
+            if (btn.innerText === 'Present') {
+                btn.classList.remove('text-on-surface-variant', 'hover:bg-surface-variant');
+                btn.classList.add('bg-primary', 'text-white');
+            } else {
+                btn.classList.remove('text-on-surface-variant', 'hover:bg-surface-variant');
+                btn.classList.add('bg-error', 'text-white');
+            }
+        }
+
+        function logPayment(name) {
+            const toast = document.getElementById('paymentToast');
+            const message = document.getElementById('toastMessage');
+            
+            message.innerText = `Salary transaction logged for ${name}`;
+            
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3000);
+        }
+    </script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('service-worker.js').catch(() => {});
+  });
+}
+</script>
+</body></html>
